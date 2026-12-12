@@ -15,6 +15,7 @@ The following languages are currently supported:
 - **Russian** (`ru`)
 - **Spanish** (`es`)
 - **Thai** (`th`)
+- **Ukrainian** (`uk`)
 
 ## How to Contribute
 ### Guidelines
